@@ -341,9 +341,51 @@ function sendToWhatsApp() {
                   `Pick-up Time: ${pickupTime}\n`;
 
     // Construct the WhatsApp URL
-    var whatsappURL = `https://wa.me/+916261372723?text=${encodeURIComponent(message)}`;
+    var whatsappURL = `https://wa.me/919893220322?text=${encodeURIComponent(message)}`;
 
     // Open WhatsApp
     window.open(whatsappURL, '_blank');
 }
 
+
+function openRentalWhatsApp(service) {
+    var message = "Hello, I am interested in your car rental service.\n" +
+                  "I want to know more about: " + service + ".\n" +
+                  "Please share the details.";
+
+    var whatsappURL = "https://wa.me/919893220322?text=" +
+                      encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+}
+
+function sendServicesToWhatsApp() {
+    const name = document.getElementById("services-name").value.trim();
+    const mobile = document.getElementById("services-mobile").value.trim();
+    const pickup = document.getElementById("services-pickup").value.trim();
+    const drop = document.getElementById("services-drop").value.trim();
+    const date = document.getElementById("services-date").value;
+
+    if (!name || !mobile || !pickup || !drop || !date) {
+        alert("Please fill in all the details.");
+        return;
+    }
+
+    if (!/^[0-9]{10}$/.test(mobile)) {
+        alert("Please enter a valid 10-digit mobile number.");
+        return;
+    }
+
+    const message =
+        "New Taxi Booking Enquiry\n\n" +
+        "Name: " + name + "\n" +
+        "Mobile: " + mobile + "\n" +
+        "Pickup: " + pickup + "\n" +
+        "Drop: " + drop + "\n" +
+        "Travel Date: " + date;
+
+    const url = "https://wa.me/919893220322?text=" +
+                encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
