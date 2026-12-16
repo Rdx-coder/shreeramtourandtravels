@@ -16748,24 +16748,26 @@ body:has(.sanwariya-hero) nav a:hover {
         width: 220px;
     }
 }
-/* Reduce booking form height on mobile */
+
+
+
+/* Reduce homepage booking form height on mobile */
 @media (max-width: 767px) {
-    .request-form {
-        padding: 18px 15px !important;
+    .premium-booking-form {
+        padding: 12px 15px !important;
     }
 
-    .request-form h2 {
-        font-size: 22px !important;
-        margin-bottom: 12px !important;
+    .premium-booking-form h2 {
+        font-size: 21px !important;
+        margin-bottom: 8px !important;
     }
 
-    .request-form .form-group {
-        margin-bottom: 10px !important;
+    .premium-booking-form .form-group {
+        margin-bottom: 7px !important;
     }
 
-    .request-form input,
-    .request-form select {
-        height: 40px !important;
-        padding: 7px 10px !important;
+    .premium-booking-form input {
+        height: 38px !important;
+        padding: 6px 10px !important;
     }
 }
