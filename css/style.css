@@ -16748,3 +16748,26 @@ body:has(.sanwariya-hero) nav a:hover {
         width: 220px;
     }
 }
+
+
+
+/* Reduce homepage booking form height on mobile */
+@media (max-width: 767px) {
+    .premium-booking-form {
+        padding: 12px 15px !important;
+    }
+
+    .premium-booking-form h2 {
+        font-size: 21px !important;
+        margin-bottom: 8px !important;
+    }
+
+    .premium-booking-form .form-group {
+        margin-bottom: 7px !important;
+    }
+
+    .premium-booking-form input {
+        height: 38px !important;
+        padding: 6px 10px !important;
+    }
+}
