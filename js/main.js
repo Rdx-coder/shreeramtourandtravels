@@ -353,7 +353,7 @@ function openRentalWhatsApp(service) {
                   "I want to know more about: " + service + ".\n" +
                   "Please share the details.";
 
-    var whatsappURL = "https://wa.me/916261372723?text=" +
+    var whatsappURL = "https://wa.me/919893220322?text=" +
                       encodeURIComponent(message);
 
     window.open(whatsappURL, "_blank");
@@ -384,7 +384,7 @@ function sendServicesToWhatsApp() {
         "Drop: " + drop + "\n" +
         "Travel Date: " + date;
 
-    const url = "https://wa.me/916261372723?text=" +
+    const url = "https://wa.me/919893220322?text=" +
                 encodeURIComponent(message);
 
     window.open(url, "_blank");
