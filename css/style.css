@@ -10461,7 +10461,7 @@ html {
     position: relative;
     min-height: 760px;
     padding: 85px 0 120px;
-    background-image: url("../images/hero-bg.png");
+    background-image: url("../images/hero-bg.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -10787,7 +10787,7 @@ html {
 
 /* SUNSET BACKGROUND - FULL HERO SECTION */
 .premium-hero {
-    background-image: url("../images/hero-bg.png") !important;
+    background-image: url("../images/hero-bg.webp") !important;
     background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
@@ -10861,7 +10861,7 @@ html {
     content: "";
     position: absolute;
     inset: -6px;
-    background-image: url("../images/hero-bg.png");
+    background-image: url("../images/hero-bg.webp");
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -15601,7 +15601,7 @@ html {
     padding: 100px 20px;
     background:
         linear-gradient(rgba(5, 12, 22, 0.82), rgba(5, 12, 22, 0.72)),
-        url("../images/sawariya.png") center/cover no-repeat;
+        url("../images/sawariya.webp") center/cover no-repeat;
     color: #fff;
 }
 
@@ -15867,7 +15867,7 @@ body:has(.sanwariya-hero) nav a:hover {
     padding: 100px 20px;
     background:
         linear-gradient(rgba(5, 12, 22, 0.84), rgba(5, 12, 22, 0.72)),
-        url("../images/khatiuji.png") center/cover no-repeat;
+        url("../images/khatiuji.webp") center/cover no-repeat;
     color: #fff;
 }
 
@@ -16491,7 +16491,7 @@ body:has(.sanwariya-hero) nav a:hover {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background-image: url("../images/ujjainmandir.png");
+    background-image: url("../images/ujjainmandir.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
